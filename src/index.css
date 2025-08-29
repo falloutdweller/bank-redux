@@ -1,14 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
 @import "tailwindcss";
 
 @theme{
-    --font-cinzel: "Cinzel Decorative", serif;
+    --font-roboto: "Roboto Slab", serif;
     --background-image-bank: url('https://images.steamusercontent.com/ugc/1773833729670834664/4979EE5AAABD1B5E90A65D38CD88F3FEE908F6D9/');
 }
 
 @layer base {
     body {
-        @apply font-cinzel;
+        @apply font-roboto;
         background-image: var(--background-image-bank);
         background-size: cover;
         background-position: center;
