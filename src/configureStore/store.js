@@ -1,11 +1,10 @@
-import {accountReducer} from "../reducer/accountReducer.js";
-import {applyMiddleware, legacy_createStore as createStore} from "redux";
-import {thunk} from "redux-thunk";
-import logger from "redux-logger";
+import {configureStore} from "@reduxjs/toolkit";
+import balance from "../features/account/balanceSlice";
+import quote from "../features/quote/quoteSlice";
 
-const initialState = {
-    balance: 0,
-    quote: "Time to cash out."
-}
 
-export const store = createStore(accountReducer, initialState, applyMiddleware(thunk, logger));
+export const store = configureStore({
+    reducer: {
+        balance, quote
+    },
+});
